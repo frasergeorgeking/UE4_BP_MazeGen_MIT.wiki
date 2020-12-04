@@ -36,7 +36,7 @@ Prerequisites & project setup|Generation properties, CSV functionality & more|Ex
 
 [[images/home/renders/render_04.png]]
 
-*[Mystic Bridge](https://sparrowdust.wixsite.com/portfolio/tileset) Tileset by Katie Millar. Additional set-dressing applied with POLYGON assets.*
+*[Mystic Bridge](https://sparrowdust.wixsite.com/portfolio/tileset) Tileset by [Katie Millar](https://twitter.com/sparrowdust_dev). Additional set-dressing applied with POLYGON assets.*
 
 [[images/home/renders/render_05.png]]
 
