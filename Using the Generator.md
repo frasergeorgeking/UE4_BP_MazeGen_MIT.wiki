@@ -49,7 +49,7 @@ Destroys the tiles associated with a previously spawned maze.
 
 Opens an Asset Picker interface, upon which the user can select a data table from a previously exported and re-imported CSV file (see Asset Picker interface below). Data tables must be placed in the `Content/Blueprints/ImportedCSVs` directory to appear in list. Upon double clicking the desired data table, spawns the associated maze. If a maze already exists in the scene before importing, it will be destroyed. 
 
-Please see [here](#importing-csv-as-compatible-data-table) for instructions on creating a compatible data table from an exported CSV file.
+Please see [here](#importing-a-csv-as-compatible-data-table) for instructions on creating a compatible data table from an exported CSV file.
 
 [[images/using-the-gen/import_csv_asset_picker.png]]
 

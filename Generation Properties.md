@@ -74,7 +74,7 @@ Please find intemised documentation on the public events of the maze controller 
 ### Generate Maze
 [[images/gen-props/generate_maze.png]]
 
-Called when spawning maze. Performs checks on requisite variables (e.g. Tile Data Table), destroys any spawned actor tiles and resets all generator variables before running Sidewinder Algorithm and spawning resulting actor tiles. Uses properties determined by the variables [above](#maze-generation-properties---variables).
+Called when spawning maze. Performs checks on requisite variables (e.g. Tile Data Table), destroys any spawned actor tiles and resets all generator variables before running Sidewinder Algorithm and spawning resulting actor tiles. Uses properties determined by the variables [above](#variables).
 
 ### Destroy Spawned Tiles
 [[images/gen-props/destroy_spawned_tiles.png]]
