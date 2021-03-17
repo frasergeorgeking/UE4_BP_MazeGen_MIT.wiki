@@ -5,9 +5,9 @@ This wiki acts as the official source of documentation for the project and will 
 Please find the main repository [here](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT). Any work-in-progress updates are accessible through the dev branch [here](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/tree/dev) (please note that this branch may contain bugs and unfinished implementations of features - use at your own caution!).
 
 ## Current Project Details
-* Latest Main Branch Release: [v2.0](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0) 
-* Unreal Engine Compatibility: 4.25+ (Experimental 4.26.x build available in [v2.0 release](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0))
-* Wiki Last Updated: 07/12/2020
+* Latest Main Branch Release: [v2.0.1](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0.1) 
+* Unreal Engine Compatibility: 4.25.x (current master branch project version) & 4.26.x (available via [release](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0.1) or in-place upgrade).
+* Wiki Last Updated: 17/03/2021
 
 ## Quick Links
 **Getting Started**|**Using the Generator**|**Custom Extensions**
