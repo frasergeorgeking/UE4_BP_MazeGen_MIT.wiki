@@ -6,8 +6,12 @@ Please find the main repository [here](https://github.com/frasergeorgeking/UE4_B
 
 ## Current Project Details
 * Latest Main Branch Release: [v2.0.1](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0.1) 
-* Unreal Engine Compatibility: 4.25.x (current master branch project version) & 4.26.x (available via [release](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0.1) or in-place upgrade).
-* Wiki Last Updated: 17/03/2021
+* Unreal Engine Compatibility:
+  - 4.25.x (current master branch project version)
+  - 4.26.x (available via [release](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0.1) or in-place upgrade)
+  - 5.0 EA (available via [release](https://github.com/frasergeorgeking/UE4_BP_MazeGen_MIT/releases/tag/v2.0.1) - in-place upgrade **not** recommended due to UE5 UI changes)
+    - *Please note that this Wiki **only** contains UE4-specific instructions (differences should be fairly minimal, however)*
+* Wiki Last Updated: 24/07/2021
 
 ## Quick Links
 **Getting Started**|**Using the Generator**|**Custom Extensions**
